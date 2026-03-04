@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay Plug Wears - Premium Clothing Store</title>
+    <!-- Use minified stylesheet in production -->
+    <link rel="stylesheet" href="style.min.css">
+    <!-- development stylesheet (non-minified) kept for editing -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <meta name="description" content="Jay Plug Wears — premium men's clothing. Shop hoodies, jackets, bags, watches and more.">
+    <meta name="theme-color" content="#333333">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jayplugwears.com/">
+    <!-- Content Security Policy: adjust as needed for production -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline';">
+    <meta property="og:title" content="Jay Plug Wears">
+    <meta property="og:description" content="Premium men's clothing — hoodies, jackets, bags, and accessories.">
+    <meta property="og:image" content="pictures/343.png">
+    <link rel="icon" href="pictures/343.png">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Performance hints -->
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <!-- Google Analytics (replace GA_MEASUREMENT_ID with your ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "Jay Plug Wears",
+      "description": "Premium men's clothing store in Nigeria.",
+      "url": "https://jayplugwears.com",
+      "logo": "https://jayplugwears.com/pictures/343.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Fashion Street",
+        "addressLocality": "Style City",
+        "addressRegion": "SC",
+        "addressCountry": "NG"
+      },
+      "openingHours": "Mo,Tu,We,Th,Fr 09:00-18:00"
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+        <div class="header-top">
+            <img src="pictures/343.png" alt="Jay Plug Wears Logo" style="height: 120px; width: auto;">
+            <h1>Jay Plug Wears</h1>
+            <button id="nav-toggle" class="nav-toggle" aria-controls="main-nav" aria-expanded="false">☰</button>
+        </div>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#home"><span class="icon">🏠</span> Home</a></li>
+                <li class="search-item">
+                    <input id="site-search" type="search" placeholder="Search products, e.g. jackets" aria-label="Search products">
+                    <div id="search-suggestions" class="suggestions" role="listbox"></div>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn" id="categories-dropbtn">Categories</a>
+                    <div class="dropdown-content">
+                        <a href="#clothing">Clothing</a>
+                        <a href="#shoes">Shoes</a>
+                        <a href="#accessories">Accessories</a>
+                        <a href="#bags">Bags</a>
+                        <a href="#watches">Watches</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#help" class="dropbtn" id="help-dropbtn"><span class="icon">❓</span> Help</a>
+                    <div class="dropdown-content">
+                        <a href="#help" data-tab="help-center">Help Center</a>
+                        <a href="#help" data-tab="place-order">Place an Order</a>
+                        <a href="#help" data-tab="payment-options">Payment Options</a>
+                        <a href="#help" data-tab="track-order">Track an Order</a>
+                        <a href="#help" data-tab="cancel-order">Cancel an Order</a>
+                        <a href="#help" data-tab="returns-refunds">Returns & Refunds</a>
+                        <a href="#help" data-tab="live-chat" style="font-weight: bold;">Live Chat</a>
+                    </div>
+                </li>
+                <li><a href="#" id="cart-link"><span class="icon">🛒</span> Cart (<span id="cart-count">0</span>)</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn" id="account-dropbtn"><span class="icon">👤</span> Account</a>
+                    <div class="dropdown-content">
+                        <a href="#" id="my-account-link">My Account</a>
+                        <a href="#" id="orders-link">Orders</a>
+                        <a href="#" id="wishlist-link">Wishlist</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Advertising bar removed -->
+
+    <main id="main">
+    <section class="hero" id="home">
+        <h2>Welcome to Jay Plug Wears</h2>
+        <p>Discover the latest trends in fashion. Shop our collection of premium clothing for men only.</p>
+        <button>Shop Now</button>
+    </section>
+
+    <section id="products" aria-label="Products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            <!-- Video product: click play to watch product video (featured first) -->
+            <div class="product" data-video="pictures/video 1.mp4">
+                <div class="video-thumb">
+                    <img src="pictures/340.jpg" alt="Product video thumbnail" loading="lazy">
+                </div>
+                <h3>Featured Jacket (Video)</h3>
+                <p class="price" data-price="99.99">$99.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="bags">
+                <img src="pictures/334.jpg" alt="LV side bag" loading="lazy">
+                <h3>LV Side Bags</h3>
+                <p class="price" data-price="29.99">$29.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="clothing">
+                <img src="pictures/311.png" alt="Denim Jeans" loading="lazy">
+                <h3>Denim Jeans</h3>
+                <p class="price" data-price="59.99">$59.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="shoes">
+                <img src="pictures/319.jpg" alt="Footwear" loading="lazy">
+                <h3>Footwear</h3>
+                <p class="price" data-price="49.99">$49.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="clothing">
+                <img src="pictures/339.jpg" alt="Hoodie" loading="lazy">
+                <h3>Hoodie</h3>
+                <p class="price" data-price="39.99">$39.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="clothing">
+                <img src="pictures/339.jpg" alt="Leather Jacket" loading="lazy">
+                <h3>Leather Jacket</h3>
+                <p class="price" data-price="89.99">$89.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="shoes">
+                <img src="pictures/342.jpg" alt="Sneakers" loading="lazy">
+                <h3>Sneakers</h3>
+                <p class="price" data-price="69.99">$69.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="watches">
+                <img src="pictures/323.jpg" alt="Silver wrist watch" loading="lazy">
+                <h3>Pure Silver Wrist Watch</h3>
+                <p class="price" data-price="19.99">$19.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="bags">
+                <img src="pictures/331.jpg" alt="Travelling Bag" loading="lazy">
+                <h3>Travelling Bag</h3>
+                <p class="price" data-price="79.99">$79.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="bags">
+                <img src="pictures/336.jpg" alt="Side Bag" loading="lazy">
+                <h3>Side Bag</h3>
+                <p class="price" data-price="39.99">$39.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="accessories">
+                <img src="pictures/326.jpg" alt="Face Cap" loading="lazy">
+                <h3>Face Cap</h3>
+                <p class="price" data-price="14.99">$14.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="accessories">
+                <img src="pictures/317.jpg" alt="Gloves" loading="lazy">
+                <h3>Leather Gloves</h3>
+                <p class="price" data-price="24.99">$24.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="accessories">
+                <img src="pictures/318.jpg" alt="Premium Leather Gloves" loading="lazy">
+                <h3>Premium Leather Gloves</h3>
+                <p class="price" data-price="49.99">$49.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="accessories">
+                <img src="pictures/319.jpg" alt="Leather Belt" loading="lazy">
+                <h3>Leather Belt</h3>
+                <p class="price" data-price="19.99">$19.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="accessories">
+                <img src="pictures/321.jpg" alt="Baseball Hat" loading="lazy">
+                <h3>Baseball Hat</h3>
+                <p class="price" data-price="16.99">$16.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <div class="product" data-category="watches">
+                <img src="pictures/322.jpg" alt="Men's Wrist Watch" loading="lazy">
+                <h3>Men's Wrist Watch</h3>
+                <p class="price" data-price="12.99">$12.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="add-to-wishlist">♥ Add to Wishlist</button>
+            </div>
+            <!-- (previously duplicated video product removed) -->
+        </div>
+    </section>
+
+    <!-- Help content stored in a template so it does not render at page end; opened from header Help links into the slide-in panel -->
+    <template id="help-template">
+        <section class="help-section" aria-label="Help and Support">
+            <h2>Help & Support</h2>
+            <div class="tabs" role="tablist" aria-label="Help topics">
+                <button class="tab-button" role="tab" data-tab="help-center" aria-selected="true">Help Center</button>
+                <button class="tab-button" role="tab" data-tab="place-order" aria-selected="false">Place an Order</button>
+                <button class="tab-button" role="tab" data-tab="payment-options" aria-selected="false">Payment Options</button>
+                <button class="tab-button" role="tab" data-tab="track-order" aria-selected="false">Track an Order</button>
+                <button class="tab-button" role="tab" data-tab="cancel-order" aria-selected="false">Cancel an Order</button>
+                <button class="tab-button" role="tab" data-tab="returns-refunds" aria-selected="false">Returns & Refunds</button>
+                <button class="tab-button" role="tab" data-tab="live-chat" aria-selected="false">Live Chat</button>
+            </div>
+
+            <div class="tab-panels">
+                <div id="help-center" class="tab-panel" role="tabpanel">
+                    <p>Welcome to the Jay Plug Wears Help Center — below you'll find quick answers and step-by-step instructions for ordering, payment, tracking, cancellations, and returns.</p>
+                    <h3>Frequently Asked Questions</h3>
+                    <dl>
+                        <dt>Do you ship internationally?</dt>
+                        <dd>Currently we ship within Nigeria only. Contact us for special international orders.</dd>
+                        <dt>How do I choose the right size?</dt>
+                        <dd>Refer to the product description or email us for size guidance.</dd>
+                        <dt>How long until my order ships?</dt>
+                        <dd>Orders typically ship within 1–3 business days.</dd>
+                    </dl>
+                </div>
+
+                <div id="place-order" class="tab-panel" role="tabpanel" hidden>
+                    <h3>How to Place an Order</h3>
+                    <ol>
+                        <li>Browse products and click "Add to Cart" for items you want.</li>
+                        <li>Open your cart (top-right) and review items, quantities and total.</li>
+                        <li>Click "Checkout" and choose a payment method (OPay or Bank Transfer).</li>
+                        <li>After payment, save your order confirmation or copy the order details email to us.</li>
+                    </ol>
+                </div>
+
+                <div id="payment-options" class="tab-panel" role="tabpanel" hidden>
+                    <h3>Payment Options</h3>
+                    <ul>
+                        <li><strong>OPay / Card:</strong> Online checkout via the OPay sandbox link (replace with live integration for production).</li>
+                        <li><strong>Bank Transfer:</strong> Use our bank details shown at checkout and email the transfer receipt to orders@jayplugwears.com.</li>
+                        <li><strong>Cash on Delivery:</strong> Not currently supported — contact us if you need an exception.</li>
+                    </ul>
+                </div>
+
+                <div id="track-order" class="tab-panel" role="tabpanel" hidden>
+                    <h3>Track an Order</h3>
+                    <p>To track your order, email orders@jayplugwears.com with your order reference and phone number. We'll reply with the current status and tracking code when available.</p>
+                </div>
+
+                <div id="cancel-order" class="tab-panel" role="tabpanel" hidden>
+                    <h3>Cancel an Order</h3>
+                    <p>Orders can be cancelled within 2 hours of placing them (before shipping). To cancel, email orders@jayplugwears.com with your order reference. If the order has already shipped, follow the Returns & Refunds procedure below.</p>
+                </div>
+
+                <div id="returns-refunds" class="tab-panel" role="tabpanel" hidden>
+                    <h3>Returns & Refunds</h3>
+                    <p>We accept returns within 7 days of delivery for faulty or incorrect items. To start a return:</p>
+                    <ol>
+                        <li>Email orders@jayplugwears.com with photos and a description of the issue.</li>
+                        <li>Ship the item back after receiving return authorization and an address from us.</li>
+                        <li>Refunds are processed within 7 business days after we receive the returned item.</li>
+                    </ol>
+                </div>
+
+                <div id="live-chat" class="tab-panel" role="tabpanel" hidden>
+                    <h3>Live Chat & Support</h3>
+                    <p>We offer live chat during business hours. Click the "Live Chat" link to open your email client pre-filled, or message us on WhatsApp at <a href="tel:+2349131759462">+2349131759462</a> for faster responses.</p>
+                    <p>Still need help? Email <a href="mailto:orders@jayplugwears.com">orders@jayplugwears.com</a> or call (+234) 9131759462.</p>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <section id="about">
+        <h2>About Us</h2>
+            <div class="filter-bar">
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="clothing">Clothing</option>
+                    <option value="shoes">Shoes</option>
+                    <option value="accessories">Accessories</option>
+                    <option value="bags">Bags</option>
+                    <option value="watches">Watches</option>
+                </select>
+                <select id="sort-select">
+                    <option value="default">Sort: Featured</option>
+                    <option value="price-asc">Price: Low → High</option>
+                    <option value="price-desc">Price: High → Low</option>
+                </select>
+                <input id="max-price" type="number" placeholder="Max $" aria-label="Max price">
+                <button id="apply-filters">Apply</button>
+                <button id="clear-filters">Clear</button>
+            </div>
+        <p>Jay Plug Wears is your go-to destination for high-quality, trendy clothing. We offer a wide range of styles for every occasion, ensuring you look and feel your best.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: Chukwuebukaani807@gmail.com</p>
+        <p>Orders: <a href="mailto:orders@jayplugwears.com" id="orders-email">orders@jayplugwears.com</a></p>
+        <p>Phone: (+234) 9131759462</p>
+        <p>Address: 123 Fashion Street, Style City, SC 12345</p>
+        <form id="newsletter-form" aria-label="Newsletter signup">
+            <label for="newsletter-email">Subscribe to our newsletter</label>
+            <input id="newsletter-email" type="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+            <p id="newsletter-feedback" aria-live="polite"></p>
+        </form>
+    </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Jay Plug Wears. All rights reserved.</p>
+    </footer>
+
+    <!-- Login/Register Modal -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="login-form">
+                <h2>Login</h2>
+                <form id="login">
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit">Login</button>
+                </form>
+                <p>Don't have an account? <a href="#" id="switch-to-register">Register</a></p>
+            </div>
+            <div id="register-form" style="display: none;">
+                <h2>Register</h2>
+                <form id="register">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit">Register</button>
+                </form>
+                <p>Already have an account? <a href="#" id="switch-to-login">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <p>Total: $<span id="cart-total">0.00</span></p>
+            <div id="checkout-actions">
+                <button id="checkout-btn">Checkout</button>
+                <button id="opay-btn" style="display:none;">Pay with OPay</button>
+                <button id="bank-btn" style="display:none;">Bank Transfer</button>
+                <button id="send-order-email" style="display:none;">Send Order Email</button>
+            </div>
+
+            <div id="payment-options" style="display:none; margin-top:10px;">
+                <p id="payment-message"></p>
+                <div id="bank-details" style="display:none;">
+                    <p><strong>Bank:</strong> Example Bank</p>
+                    <p><strong>Account Name:</strong> Jay Plug Wears</p>
+                    <p><strong>Account Number:</strong> 1234567890</p>
+                    <button id="copy-account">Copy Account Number</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Modal -->
+    <div id="wishlist-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Wishlist</h2>
+            <div id="wishlist-items"></div>
+        </div>
+    </div>
+    <!-- Orders Modal (order history) -->
+    <div id="orders-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Orders</h2>
+            <div id="orders-list">
+                <!-- Orders rendered here from localStorage -->
+            </div>
+        </div>
+    </div>
+    <!-- Product detail modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="product-detail">
+                <h2 id="pd-name"></h2>
+                <div id="pd-media"></div>
+                <p id="pd-price"></p>
+                <p id="pd-desc"></p>
+                <div id="pd-actions">
+                    <button id="pd-add-to-cart">Add to Cart</button>
+                    <button id="pd-checkout">Buy Now</button>
+                </div>
+
+                <div id="pd-reviews">
+                    <h3>Customer Reviews</h3>
+                    <div id="reviews-list"></div>
+                    <form id="review-form">
+                        <input id="review-name" type="text" placeholder="Your name" required>
+                        <label for="review-rating">Rating</label>
+                        <select id="review-rating">
+                            <option value="5">5</option>
+                            <option value="4">4</option>
+                            <option value="3">3</option>
+                            <option value="2">2</option>
+                            <option value="1">1</option>
+                        </select>
+                        <textarea id="review-comment" placeholder="Write a short review" required></textarea>
+                        <button type="submit">Submit Review</button>
+                    </form>
+                </div>
+
+                <div id="pd-related">
+                    <h3>Related products</h3>
+                    <div id="related-list" class="related-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- in development the unminified source is easier to debug; replace with a minified bundle before launch -->
+    <script src="script.js" defer></script>
+</body>
+</html>
